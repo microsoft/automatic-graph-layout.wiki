@@ -10,6 +10,11 @@ I've tried to use
 `IViewerEdge vEdge = fGViewer.RouteEdge(dEdge);`  
 `this.fGViewer.AddEdge(vEdge, false);`  
 
-But results are not so good... problems with Ports.
+But results are not so good...  
+
+I've also tried to create a GeometryNode  
+`Microsoft.Msagl.Routing.StraightLineEdges.CreateSimpleEdgeCurveWithUnderlyingPolyline(geomEdge);`  
+But I got Ports problems.
+
 
 thanks for any help
