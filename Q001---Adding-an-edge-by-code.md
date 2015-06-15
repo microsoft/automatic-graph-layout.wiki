@@ -2,16 +2,13 @@
 
 On former versions one was able to add an edge between two nodes, in code. Now it seems that the editor is only dealing with drag between nodes approach. Is there any proper way to add edges programaticaly?
 I used this :
-`Microsoft.Msagl.Drawing.IViewerEdge dEdge = (fGViewer as IViewer).CreateEdge(nodeFound.Node, node1);  `
-``
-`this.fGViewer.AddEdge(dEdge, false);  `
+`Microsoft.Msagl.Drawing.IViewerEdge dEdge = (fGViewer as IViewer).CreateEdge(nodeFound.Node, node1);`  
+`this.fGViewer.AddEdge(dEdge, false);`  
 
 I've tried to use  
-`Microsoft.Msagl.Drawing.Edge dEdge = this.fGViewer.Graph.AddEdge(nodeFound.Node.Id, node1.Id);  `
-``
-`IViewerEdge vEdge = fGViewer.RouteEdge(dEdge);  `
-``
-`this.fGViewer.AddEdge(vEdge, false);  `
+`Microsoft.Msagl.Drawing.Edge dEdge = this.fGViewer.Graph.AddEdge(nodeFound.Node.Id, node1.Id);`  
+`IViewerEdge vEdge = fGViewer.RouteEdge(dEdge);`  
+`this.fGViewer.AddEdge(vEdge, false);`  
 
 But results are not so good... problems with Ports.
 
