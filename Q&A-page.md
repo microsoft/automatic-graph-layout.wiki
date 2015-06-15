@@ -1,1 +1,1 @@
-Adding an edge by code, between to existent nodes, to the graph editor without having to reload layout ?
+* Adding an edge by code, between to existent nodes, to the graph editor without having to reload layout ?
