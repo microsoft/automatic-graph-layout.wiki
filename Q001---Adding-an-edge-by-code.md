@@ -2,7 +2,5 @@
 
 On former versions one was able to add an edge between two nodes, in code.
 
-`
-code
-code2
-`
+`code
+code2`
