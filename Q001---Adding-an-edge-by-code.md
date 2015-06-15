@@ -12,7 +12,7 @@ I've tried to use
 
 But results are not so good...  
 
-I've also tried to create a GeometryNode  
+I've also tried to create a GeometryEdge  
 `Microsoft.Msagl.Routing.StraightLineEdges.CreateSimpleEdgeCurveWithUnderlyingPolyline(geomEdge);`  
 But I got Ports problems.
 
